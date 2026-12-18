@@ -29,4 +29,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Deploying the Changes
-        run: echo "Deplyoing the new changes"
+        run: echo "Deplyoing the new changes "
