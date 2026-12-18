@@ -1,0 +1,26 @@
+name: CICD
+on: workflow_dispatch
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone the repo
+        run: echo "Cloning the repo"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build using Docker repo
+        run: echo "Building using Docker" 
+        
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Running the test
+        run: echo "Running the test cases"
+        
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploying the Changes
+        run: echo "Deplyoing the new changes"
