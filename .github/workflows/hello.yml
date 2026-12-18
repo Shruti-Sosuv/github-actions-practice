@@ -1,0 +1,14 @@
+# workflow should have a name
+name: github-actions-practice
+on:
+ workflow_dispatch: 
+#jobs
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+       - name: Say hello to everyone
+         run: echo "Hello "
+  
+#Actions
+#steps
