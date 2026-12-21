@@ -10,6 +10,10 @@ jobs:
     steps:
       - name: Checkout the clone
         uses: actions/checkout@v7
+      - name: setup python
+        uses: actions/setup-python@v5
+        with:
+          python-version: 3.14
       - name: Install Linter
         run : pip install ruff
       - name: run the linter
