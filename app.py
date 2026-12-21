@@ -1,4 +1,4 @@
-# This code is for learning
+# This code is for learning and to trigger the linter pipeline
 from flask import Flask, render_template
 app = Flask(__name__)
 
